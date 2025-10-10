@@ -7,7 +7,7 @@ You will learn how to:
 
 - Model API data in Dart
 - Create an API service to fetch paginated data
-- Manage complex async state with Riverpod’s AsyncNotifier
+- Manage complex async state with Riverpod’s `AsyncNotifier`
 - Implement pagination logic safely (avoid duplicate calls, track loading states)
 - Build a UI that reacts to state changes and supports infinite scroll
 
