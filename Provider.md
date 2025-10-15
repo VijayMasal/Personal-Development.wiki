@@ -1,3 +1,5 @@
+
+***
 # Flutter Provider 
 
 ## Overview
@@ -163,3 +165,118 @@ Use `Provider` when:
 - You need to share state between many widgets.
 - You want to react to state changes and rebuild UI accordingly.
 - You need a clean separation of logic and UI.
+
+
+***
+
+## Example ThemeNotifier
+
+### ✅ Step 1: Create the ThemeNotifier
+
+Create a class that manages the theme state.
+
+```dart
+// lib/theme_notifier.dart
+import 'package:flutter/material.dart';
+
+class ThemeNotifier with ChangeNotifier {
+  ThemeMode _themeMode = ThemeMode.light;
+
+  ThemeMode get themeMode => _themeMode;
+
+  bool get isDarkMode => _themeMode == ThemeMode.dark;
+
+  void toggleTheme(bool isOn) {
+    _themeMode = isOn ? ThemeMode.dark : ThemeMode.light;
+    notifyListeners(); // notify UI to rebuild
+  }
+}
+
+```
+
+### ✅ Step 2: Provide the ThemeNotifier in `main.dart`
+
+Wrap your app with `ChangeNotifierProvider` and use the `Consumer` to apply the current theme.
+
+```dart
+// lib/main.dart
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'theme_notifier.dart';
+import 'home_screen.dart';
+
+void main() {
+  runApp(
+    ChangeNotifierProvider(
+      create: (_) => ThemeNotifier(),
+      child: const MyApp(),
+    ),
+  );
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Consumer<ThemeNotifier>(
+      builder: (context, themeNotifier, child) {
+        return MaterialApp(
+          title: 'Theme Switcher App',
+          themeMode: themeNotifier.themeMode,
+          theme: ThemeData.light(),
+          darkTheme: ThemeData.dark(),
+          home: const HomeScreen(),
+        );
+      },
+    );
+  }
+}
+
+```
+
+### ✅ Step 3: Create the UI with Theme Toggle
+
+Use a `Switch` to let the user toggle the theme.
+
+```dart
+// lib/home_screen.dart
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'theme_notifier.dart';
+
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final themeNotifier = Provider.of<ThemeNotifier>(context);
+
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Theme Switcher'),
+      ),
+      body: Center(
+        child: SwitchListTile(
+          title: const Text('Dark Mode'),
+          value: themeNotifier.isDarkMode,
+          onChanged: (value) {
+            themeNotifier.toggleTheme(value);
+          },
+        ),
+      ),
+    );
+  }
+}
+
+```
+
+### 🎉 Result
+
+The app starts in Light Mode.
+
+Toggling the switch changes the theme to Dark Mode or vice versa.
+
+The theme state is managed globally via Provider.
+
+Theme persists only during the session (persistence can be added using shared_preferences if needed).
