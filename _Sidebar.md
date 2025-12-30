@@ -1,7 +1,5 @@
 ## 📚 Mobile Development
 
-- [[Home]]
-
 - **Flutter**
   - [[Flutter Overview]]
   - [[Flutter Installation]]
