@@ -195,12 +195,3 @@ When data updates frequently or comes from external sources like Firebase.
 * **yield → emits data**
 * **async* → creates Stream**
 
----
-
-If you want next:
-✔ **MCQs**
-✔ **Live coding interview tasks**
-✔ **Firebase + StreamBuilder questions**
-✔ **Cheat sheet PDF-style notes**
-
-Just tell me 👍
