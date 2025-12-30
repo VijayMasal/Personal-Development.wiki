@@ -3,7 +3,7 @@
 - **Flutter**
   - [[Flutter Interview Preparation Guide]]
   - [[Future, async, and await]]
-  - [[Flutter Project Structure]]
+  - [[Flutter Provider]]
   - [[Flutter Widgets]]
   - [[Flutter State Management]]
   - [[Flutter Navigation]]
