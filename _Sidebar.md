@@ -5,7 +5,7 @@
   - [[Future, async, and await]]
   - [[Provider]]
   - [[Riverpod Pagination Demo App]]
-  - [[Flutter State Management]]
+  - [[Riverpod vs Bloc — Pros & Cons]]
   - [[Flutter Navigation]]
 
 - **iOS**
