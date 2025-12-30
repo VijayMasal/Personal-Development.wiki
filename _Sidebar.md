@@ -6,7 +6,7 @@
   - [[Provider]]
   - [[Riverpod Pagination Demo App]]
   - [[Riverpod vs Bloc — Pros & Cons]]
-  - [[Flutter Navigation]]
+  - [[Stream, StreamBuilder, and FutureBuilder]]
 
 - **iOS**
   - [[iOS Overview]]
