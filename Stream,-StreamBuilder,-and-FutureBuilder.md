@@ -17,8 +17,6 @@ Result | return | yield
 <hr><h1>7️⃣ Common Interview Mistakes ⚠️</h1><p>❌ Calling Future inside <code inline="">build()</code> repeatedly<br>❌ Using FutureBuilder for live data<br>❌ Using StreamBuilder for one-time API call</p><p>✅ Call Future once in <code inline="">initState</code><br>✅ Use Stream for real-time updates</p><hr><h1>8️⃣ Real-Life Analogy 🚍</h1><h3>Bus Stop Example</h3><ul><li><p><strong>Future</strong> → Taxi (comes once)</p></li><li><p><strong>Stream</strong> → Bus route (many buses)</p></li><li><p><strong>FutureBuilder</strong> → Waiting for taxi</p></li><li><p><strong>StreamBuilder</strong> → Watching buses arrive</p></li></ul><hr><h1>9️⃣ One-Line Interview Answers</h1><ul><li><p><strong>Future = single async result</strong></p></li><li><p><strong>Stream = multiple async results</strong></p></li><li><p><strong>FutureBuilder = build UI once</strong></p></li><li><p><strong>StreamBuilder = build UI repeatedly</strong></p></li></ul></body>
 </html> 
 
-Here are **commonly asked Flutter interview questions** focused on **Stream, StreamBuilder, and FutureBuilder**, from **basic → advanced**, with **clear, short answers** you can remember easily.
-
 ---
 
 ## 🔹 Basic Interview Questions
