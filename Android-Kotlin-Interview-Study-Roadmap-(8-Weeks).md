@@ -100,6 +100,7 @@ Almost every Android job asks this.
 
 ### Day 14 — Mini Revision + Practice
 
+
 ---
 
 ## WEEK 3 — Android Fundamentals
