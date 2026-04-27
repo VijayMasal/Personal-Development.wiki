@@ -6,3 +6,4 @@
 4. What is variable and types of variable
 5. What is `val`
 5. What is `var`
+6. What is `type inference`
