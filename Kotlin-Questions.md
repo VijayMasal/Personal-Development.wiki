@@ -7,3 +7,4 @@
 5. What is `val`
 5. What is `var`
 6. What is `type inference`
+7. What is collection and types of collection
